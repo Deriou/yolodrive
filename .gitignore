@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+
+# Datasets: keep only documentation
+data/**
+!data/README.md
+
+# Model weights and exported models
+weights/**
+!weights/README.md
+*.pt
+*.pth
+*.weights
+*.onnx
+*.engine
+*.tflite
+
+# Training artifacts
+runs/
+work_dirs/
+wandb/
+logs/
+checkpoints/
+
+# Generated outputs
+outputs/**
+!outputs/README.md
+*.mp4
+*.mov
+*.avi
+
+# Large archives and installers
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.exe
+*.pkg
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
