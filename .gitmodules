@@ -1,0 +1,3 @@
+[submodule "yolov5"]
+	path = modules/vehicle_tracking/vendor/yolov5
+	url = https://github.com/ultralytics/yolov5.git

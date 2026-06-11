@@ -1,0 +1,30 @@
+source: data/vehicle/videos/highway.mp4
+output: outputs/vehicle/highway_trained_tracked.mp4
+
+detector:
+  weights: outputs/vehicle/training/highway_yolov5m/weights/best.pt
+  image_size: 1280
+  confidence_threshold: 0.50
+  iou_threshold: 0.50
+  device: auto
+
+tracker:
+  reid_weights: weights/vehicle/deepsort/ckpt.t7
+  max_distance: 0.20
+  minimum_confidence: 0.30
+  nms_max_overlap: 0.50
+  max_iou_distance: 0.70
+  max_age: 70
+  n_init: 3
+  nn_budget: 100
+
+counting:
+  enabled: true
+  line_orientation: horizontal
+  # Ratio of frame height or width, depending on orientation.
+  line_position: 0.60
+
+visualization:
+  show_window: false
+  draw_track_id: true
+  draw_trajectory: true

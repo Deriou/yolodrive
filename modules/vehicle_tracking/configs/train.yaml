@@ -1,0 +1,12 @@
+dataset: modules/vehicle_tracking/configs/dataset.yaml
+weights: weights/vehicle/highway_m_300.pt
+
+epochs: 100
+batch_size: 8
+image_size: 640
+workers: 4
+device: auto
+cache_images: false
+
+project: outputs/vehicle/training
+name: highway_yolov5m

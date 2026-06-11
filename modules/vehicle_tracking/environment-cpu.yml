@@ -1,0 +1,14 @@
+name: yolodrive-vehicle-cpu
+
+channels:
+  - pytorch
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip=24.0
+  - pytorch=2.1.2
+  - torchvision=0.16.2
+  - cpuonly
+  - pip:
+      - -r requirements.txt
